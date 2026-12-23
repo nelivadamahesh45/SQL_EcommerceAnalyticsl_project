@@ -1,0 +1,2 @@
+# SQL_EcommerceAnalyticsl_project
+this project is a EcommerceAnalyticsl_project_Sql
